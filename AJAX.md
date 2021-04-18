@@ -1,5 +1,11 @@
 # Documentation
 
+This project is based on React, and axios is used to cover the ajax usage.
+
+There are, PUT, POST, DELETE, GET methods adapting into the dispatch.
+
+### Authentication actions
+
 ```
 // Check token & load user
 export const loadUser = () => (dispatch, getState) => {
@@ -69,6 +75,7 @@ export const login = ({username, password}) => dispatch => {
 }
 ```
 
+### Comment Actions
 ```
 // Write a method to create a comment for a givn post
 export const createComment = (post_url, {content, contentType}) => (dispatch, getState) => {
@@ -134,6 +141,7 @@ export const getComments = (post_url, page) => (dispatch, getState) => {
 }
 ```
 
+### Inbox Actions
 ```
 // GET inbox by authorID
 export const getCurAuthorInbox = (page, size) => (dispatch, getState) => {
@@ -209,6 +217,7 @@ export const deleteinboxByID= (item_id) => (dispatch, getState) => {
 }
 ```
 
+### Like Actions
 ```
 export const createLikeComment = (object, callback) => (dispatch, getState) => {
     // Options can be anything, I will include index in comment list
@@ -320,6 +329,7 @@ export const getLikes = (type, object) => (dispatch, getState) => {
 }
 ```
 
+### Post Actions
 ```
 // CREATE POST
 export const createPost = (post) => (dispatch, getState) => {
@@ -471,6 +481,7 @@ export const deletePost = (id) => (dispatch, getState) => {
 
 ```
 
+### Profile actions
 ```
 // GET profile by my authorID
 export const getMyProfile = () => (dispatch, getState) => {
